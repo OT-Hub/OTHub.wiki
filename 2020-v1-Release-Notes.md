@@ -32,7 +32,7 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 * Split the screen into 3 sections
 
 ### Data Creators Page
-* Added Last Job column
+* Added ```Last Job``` column
 
 ### Jobs Page
 * Renamed ```Time``` column to ```Created```
