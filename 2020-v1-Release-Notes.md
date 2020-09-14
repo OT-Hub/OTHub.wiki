@@ -15,6 +15,9 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 ### System Status Page
 * System Status page redesigned and includes more information
 
+### Data Holders List Page
+* Renamed some of the column headers
+
 ### Data Holder Page
 * Node uptime history now shows the last 3 days instead of 1 day
 * Node uptime history can be zoomed in/out via mouse scroll
@@ -27,6 +30,9 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 * Updated web3/metamask library
 * Removed error message showing when you use a gas price higher than 20 gwei
 * Split the screen into 3 sections
+
+### Data Creators Page
+* Added Last Job column
 
 ### Jobs Page
 * Renamed ```Time``` column to ```Created```
