@@ -28,7 +28,11 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 * Removed error message showing when you use a gas price higher than 20 gwei
 * Split the screen into 3 sections
 
-### Job Page
+### Jobs Page
+* Renamed ```Time``` column to ```Created```
+* Added new column called ```Started``` which is the time the job was finalized
+
+### Job Detail Page
 * Timeline section has been redesigned (additional improvements to come in later versions)
 
 ### My Nodes Page
