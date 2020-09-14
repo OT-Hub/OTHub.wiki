@@ -7,6 +7,7 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 * Exporting data from the website now gives you the raw data from the database without any processing done by the website. The format/columns will be different from the previous export functionality but the same data is available.
 * Fixed some OT nodes not being detected as online due to an incorrect filter when searching for new nodes on the network
 * Updated links across the website to use the new document/guide websites
+* When performing online checks only nodes with blockchain activity in the last few months or were recently online are included. This will reduce potential spam issues arising from decommissioned nodes/ip addresses.
 
 ### Home Page
 * Home page redesigned with new charts
