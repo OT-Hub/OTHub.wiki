@@ -5,6 +5,8 @@ This release was focused on open sourcing all remaining aspects of the OT Hub so
 * Added dropdown to switch between Mainnet and Testnet in the navigation header
 * Performing a manual online check for a node now adds that specific check into the history
 * Exporting data from the website now gives you the raw data from the database without any processing done by the website. The format/columns will be different from the previous export functionality but the same data is available.
+* Fixed some OT nodes not being detected as online due to an incorrect filter when searching for new nodes on the network
+* Updated links across the website to use the new document/guide websites
 
 ### Home Page
 * Home page redesigned with new charts
