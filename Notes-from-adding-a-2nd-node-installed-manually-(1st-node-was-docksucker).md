@@ -22,7 +22,7 @@
 
 ### Setup 2nd node folder for your config (this is the 2nd node equivalent to `/root/.origintrail_noderc/`, note: this is a folder, not a file. It will contain things like your system.db)
 1. `cd /`
-2. `mkdir /sallyConfig`
+2. `mkdir /sallyconfig`
 
 ### Setup 2nd node folder (part 2)
 1. `cd /sally`
@@ -83,8 +83,8 @@ I have never gotten the NPM commands to work such as npm run setup, this just ca
 
 Instead use this:
 1. `cd /sally`
-2. `node scripts/setup.js --configDir /sallyConfig/
-3. `cd /sallyConfig`
+2. `node scripts/setup.js --configDir /sallyconfig/
+3. `cd /sallyconfig`
 4. `ls` and you should see a system.db file in here. If you don't... check your console output and you might find it has overwritten the first nodes system.db file in the /root/.origintrail_noderc/system.db. If it has overwritten it, I recommend restoring the file in here with your backup.
 
 ### Running your node/testing it
