@@ -85,3 +85,12 @@ Instead use this:
 2. `node scripts/setup.js --configDir /sallyConfig/
 3. `cd /sallyConfig`
 4. `ls` and you should see a system.db file in here. If you don't... check your console output and you might find it has overwritten the first nodes system.db file in the /root/.origintrail_noderc/system.db. If it has overwritten it, I recommend restoring the file in here with your backup.
+
+### Running your node/testing it
+
+**Please do not use npm start as it causes it to mix up with your first node. It may be possible to use it in the future but it's not known yet how to fix that.**
+
+1. `cd /sally`
+2. `node node_version_check.js && node --max-old-space-size=2048 ot-node.js --configDir /sallyconfig/`
+
+Note the commands behind things like npm start can be found at https://github.com/OriginTrail/ot-node/blob/184d9ea9bcac4540e67a83bd5437660c6965a2b4/package.json which is where I found the node commands.
