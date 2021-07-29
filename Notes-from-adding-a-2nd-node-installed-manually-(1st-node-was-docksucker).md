@@ -8,7 +8,7 @@
 2. Use the cat command to view the password and save a copy to your password manager or in a notepad for later use
 
 ### Setup 2nd Systemd service
-1. `cd /lib/systemd/service`
+1. `cd /lib/systemd/system`
 2. `cp otnode.service sally.service`
 3. `nano sally.service`, I think it was just pointing it to a different folder path. So instead of /ot-node/ it was /sally/
 4. `systemctl enable sally`
@@ -94,3 +94,7 @@ Instead use this:
 2. `node node_version_check.js && node --max-old-space-size=2048 ot-node.js --configDir /sallyconfig/`
 
 Note the commands behind things like npm start can be found at https://github.com/OriginTrail/ot-node/blob/184d9ea9bcac4540e67a83bd5437660c6965a2b4/package.json which is where I found the node commands.
+
+### Things I have not resolved yet
+
+1. NPM commands don't work (npm run etc) as they're missing the config folder param
