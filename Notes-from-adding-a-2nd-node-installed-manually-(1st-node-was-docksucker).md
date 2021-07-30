@@ -76,6 +76,11 @@
  "node_remote_control_port": 3001
 }
 ```
+4. `nano .env`
+
+Paste this inside:
+```NODE_ENV=mainnet```
+
 
 ### Run setup commands for NPM/node
 
