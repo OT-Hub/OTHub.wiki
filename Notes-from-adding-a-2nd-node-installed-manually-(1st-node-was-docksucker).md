@@ -83,7 +83,7 @@ I have never gotten the NPM commands to work such as npm run setup, this just ca
 
 Instead use this:
 1. `cd /sally`
-2. `node scripts/setup.js --configDir /sallyconfig/
+2. `node scripts/setup.js --configDir /sallyconfig/`
 3. `cd /sallyconfig`
 4. `ls` and you should see a system.db file in here. If you don't... check your console output and you might find it has overwritten the first nodes system.db file in the /root/.origintrail_noderc/system.db. If it has overwritten it, I recommend restoring the file in here with your backup.
 
