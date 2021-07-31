@@ -10,8 +10,8 @@
 ### Setup 2nd Systemd service
 1. `cd /lib/systemd/system`
 2. `cp otnode.service sally.service`
-3a. `nano sally.service`, So instead of /ot-node/ it was /sally/
-3b. I also changed this line to be (notice configDir at the end): ExecStart=/usr/bin/node --max-old-space-size=2048 ot-node.js --configDir /sallyconfig/
+3. `nano sally.service`, So instead of /ot-node/ it was /sally/
+3. I also changed this line to be (notice configDir at the end): ExecStart=/usr/bin/node --max-old-space-size=2048 ot-node.js --configDir /sallyconfig/
 4. `systemctl enable sally`
 
 ### Setup 2nd node folder (part 1)
