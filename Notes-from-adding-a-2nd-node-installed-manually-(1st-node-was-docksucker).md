@@ -60,7 +60,7 @@
     "database": {
       "provider": "arangodb",
       "username": "root",
-      "password": "dqpSG1OsIIzyDJrxq/NF+JWW5sva9muxue5wcU10Mzw=",
+      "password": "PUTARRANGOPASSWORDHERE",
       "password_file_name": "arango.txt",
       "port": 8529,
       "database": "origintrail-soda",
