@@ -33,19 +33,20 @@
 ```
 {
         "dh_max_holding_time_in_minutes": 525600,
+		"node_port": 5279,
         "network": {
-        "hostname": "PLSFILLMEIN",
+        "hostname": "soda.othub.info",
         "remoteWhitelist": [ "127.0.0.1"]
         },
-        "initial_deposit_amount": "3000000000000000000000",
+        "initial_deposit_amount": "4000000000000000000000",
         "blockchain": {
         "implementations": [
                 {
                 "blockchain_title": "xDai",
                 "network_id": "xdai:mainnet",
-                "node_wallet": "removed",
-                "node_private_key": "PLSFILLMEIN",
-                "management_wallet": "PLSFILLMEIN",
+                "node_wallet": "0x9A79837A9b8Eaf885d07d558d3393EFC14E6fa5A",
+                "node_private_key": "377b267d2ab8f5bbf73d06a864d26a97398612a44f37dd50e43e07c2ddd09624",
+                "management_wallet": "0x3c79a5653DeF6f8BCbE994Ea1C62e39d657aB25d",
               "dh_price_factor" : "0.1",
               "disable_auto_payouts" : "false"
                 }
@@ -59,10 +60,10 @@
     "database": {
       "provider": "arangodb",
       "username": "root",
-      "password": "PLSFILLMEIN",
+      "password": "dqpSG1OsIIzyDJrxq/NF+JWW5sva9muxue5wcU10Mzw=",
       "password_file_name": "arango.txt",
       "port": 8529,
-      "database": "origintrail-PLSCHANGEME",
+      "database": "origintrail-soda",
       "host": "localhost",
       "max_path_length": 1000,
       "replication_info": {
@@ -72,8 +73,8 @@
         "port": "8529"
       }
     },
-	"node_rpc_port": 8901,
- "node_remote_control_port": 3001
+	"node_rpc_port": 8902,
+ "node_remote_control_port": 3002
 }
 ```
 4. `nano .env`
